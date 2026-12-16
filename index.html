@@ -217,6 +217,19 @@
     .footer-v2-right{align-items:flex-start;width:100%;}
     .footer-v2-btns{flex-wrap:wrap;}
   }
+  .quick-nav .quick-intake{color:#1c3355;font-weight:800;}
+  .hero-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:470px;}
+  .intent-link{display:grid;gap:3px;min-width:0;border:1px solid #1c3355;border-radius:12px;padding:13px 15px;text-decoration:none;line-height:1.35;}
+  .intent-link strong{font-size:16px;font-weight:800;letter-spacing:-.02em;}
+  .intent-link small{font-size:13px;font-weight:600;}
+  .intent-link:hover,.intent-link:focus-visible{box-shadow:0 5px 14px #1c335524;}
+  .intent-buy{background:#1c3355;color:#fff;}
+  .intent-buy small{color:#e0eaff;}
+  .intent-sell{background:#fff;color:#1c3355;}
+  .intent-sell small{color:#475569;}
+  .hero-blog-link{display:block;width:fit-content;margin-top:15px;font-size:14px;font-weight:700;color:#1c3355;text-decoration:underline;text-underline-offset:3px;}
+  .hero-call{margin-top:16px;}
+  @media (max-width:380px){.intent-link{padding:12px 10px;}.intent-link strong{font-size:15px;}}
 </style>
 </head>
 <body>
@@ -224,7 +237,7 @@
 <div class="top-bar">
   <div class="container">
     <span class="top-bar-tag">파주 운정신도시 공인중개사무소</span>
-    <a class="top-bar-phone" href="tel:031-943-8000">📞 031-943-8000</a>
+    <a class="top-bar-phone" href="tel:031-943-8000">전화 031-943-8000</a>
   </div>
 </div>
 
@@ -242,7 +255,7 @@
       <a href="#services">취급 업무</a>
       <a href="https://blog.naver.com/k-top3" target="_blank" rel="noopener">블로그</a>
       <a href="#contact">오시는 길</a>
-      <a href="https://pajuktop.com/maemul.html">매물접수</a>
+      <a href="/maemul.html">상담·매물접수</a>
       <a class="nav-cta" href="tel:031-943-8000">전화 상담</a>
     </nav>
   </div>
@@ -250,11 +263,11 @@
 
 <div class="quick-nav" aria-label="빠른 메뉴">
   <div class="container">
+    <a class="quick-intake" href="/maemul.html">상담·접수</a>
     <a href="#about">사무실 소개</a>
     <a href="#services">취급 업무</a>
     <a href="https://blog.naver.com/k-top3" target="_blank" rel="noopener">블로그</a>
     <a href="#contact">오시는 길</a>
-    <a href="https://pajuktop.com/maemul.html">매물접수</a>
   </div>
 </div>
 
@@ -268,9 +281,10 @@
         <h1>케이탑부동산과 함께<br><em>정직하고 빠른</em><br>부동산 의사결정</h1>
         <p class="lead">운정신도시 아파트 매매·전월세부터 상가·토지, 신규 분양 상담까지 대표 공인중개사가 직접 안내합니다.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="https://pajuktop.com/maemul.html">온라인 매물 접수</a>
-          <a class="btn btn-outline" href="https://blog.naver.com/k-top3" target="_blank" rel="noopener">네이버 블로그 보기</a>
+          <a class="intent-link intent-buy" href="/maemul.html?type=buy"><strong>매수·임차 상담</strong><small>집을 구해요 <span aria-hidden="true">→</span></small></a>
+          <a class="intent-link intent-sell" href="/maemul.html?type=sell"><strong>매도·임대 의뢰</strong><small>매물을 내놓아요 <span aria-hidden="true">→</span></small></a>
         </div>
+        <a class="hero-blog-link" href="https://blog.naver.com/k-top3" target="_blank" rel="noopener">네이버 블로그 보기 <span aria-hidden="true">→</span></a>
         <a class="hero-call" href="tel:031-943-8000" aria-label="케이탑부동산 전화 상담 031-943-8000">
           <span class="hero-call-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
           <span class="hero-call-text"><small>전화 상담 · 대표 공인중개사가 직접 받습니다</small><b>031-943-8000</b></span>
@@ -287,28 +301,28 @@
     <div class="container">
       <h2 class="sec-title">주요 취급 업무</h2>
       <div class="property-card-grid">
-        <a class="property-card" href="https://pajuktop.com/maemul.html">
+        <a class="property-card" href="/maemul.html?type=buy">
           <div class="cat-card-img" style="background-image:url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&q=80')"></div>
           <div class="cat-card-overlay"></div>
           <div class="cat-card-body">
             <span class="cat-card-name">아파트 매매·전월세</span>
-            <span class="cat-card-more">상담 접수 →</span>
+            <span class="cat-card-more">매수·임차 상담 →</span>
           </div>
         </a>
-        <a class="property-card" href="https://pajuktop.com/maemul.html">
+        <a class="property-card" href="/maemul.html">
           <div class="cat-card-img" style="background-image:url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80')"></div>
           <div class="cat-card-overlay"></div>
           <div class="cat-card-body">
             <span class="cat-card-name">상가 · 토지</span>
-            <span class="cat-card-more">상담 접수 →</span>
+            <span class="cat-card-more">상담·매물접수 →</span>
           </div>
         </a>
-        <a class="property-card" href="https://pajuktop.com/maemul.html">
+        <a class="property-card" href="/maemul.html?type=buy">
           <div class="cat-card-img" style="background-image:url('https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?w=600&q=80')"></div>
           <div class="cat-card-overlay"></div>
           <div class="cat-card-body">
             <span class="cat-card-name">분양 상담</span>
-            <span class="cat-card-more">상담 접수 →</span>
+            <span class="cat-card-more">전화 상담 안내 →</span>
           </div>
         </a>
         <a class="property-card" href="https://blog.naver.com/k-top3" target="_blank" rel="noopener">
@@ -358,7 +372,7 @@
           <div class="location-row"><span class="location-row-label">주소</span><span class="location-row-value">경기 파주시 양지로 112<br>초롱꽃마을 11단지 단지내상가 108호 (운정신도시)</span></div>
           <div class="location-row"><span class="location-row-label">전화</span><span class="location-row-value"><a href="tel:031-943-8000">031-943-8000</a></span></div>
           <div class="location-row"><span class="location-row-label">블로그</span><span class="location-row-value"><a href="https://blog.naver.com/k-top3" target="_blank" rel="noopener">blog.naver.com/k-top3</a></span></div>
-          <div class="location-row"><span class="location-row-label">매물접수</span><span class="location-row-value"><a href="https://pajuktop.com/maemul.html">온라인 매물 접수 바로가기</a></span></div>
+          <div class="location-row"><span class="location-row-label">상담·접수</span><span class="location-row-value"><a href="/maemul.html">상담·매물접수 바로가기</a></span></div>
         </div>
         <div class="location-map">
           <b>초롱꽃마을 11단지 단지내상가 108호</b>
@@ -374,12 +388,12 @@
       <div class="ab-cta-box">
         <div>
           <h2>어떤 부동산이든 편하게 물어보세요</h2>
-          <p>매도·임대 의뢰부터 매수 상담까지, 확인 후 바로 연락드립니다.</p>
+          <p>집을 구하시면 전화로 상담해 드립니다. 매도·임대는 온라인으로 의뢰하실 수 있습니다.</p>
         </div>
         <div class="ab-cta-btns">
           <a class="btn ab-btn-gold" href="tel:031-943-8000">📞 031-943-8000</a>
           <a class="btn ab-btn-line" href="https://blog.naver.com/k-top3" target="_blank" rel="noopener">블로그</a>
-          <a class="btn ab-btn-line" href="https://pajuktop.com/maemul.html">매물접수 →</a>
+          <a class="btn ab-btn-line" href="/maemul.html">상담·매물접수 →</a>
         </div>
       </div>
     </div>
@@ -407,7 +421,7 @@
       <div class="footer-v2-btns">
         <a class="fv2-btn fv2-tel" href="tel:031-943-8000"><svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>전화상담</a>
         <a class="fv2-btn fv2-blog" href="https://blog.naver.com/k-top3" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M19 3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>블로그</a>
-        <a class="fv2-btn fv2-inquiry" href="https://pajuktop.com/maemul.html"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>매물접수</a>
+        <a class="fv2-btn fv2-inquiry" href="/maemul.html"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>상담·매물접수</a>
       </div>
     </div>
   </div>

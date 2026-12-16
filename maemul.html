@@ -151,6 +151,24 @@
     .form-frame{min-height:1700px;}
     .fab-call{right:14px;bottom:14px;padding:12px 18px;font-size:0.9rem;}
   }
+  [hidden]{display:none !important;}
+  .mode-tab{border:2px solid var(--gray-line);}
+  .mode-tab:focus-visible,.intake-action:focus-visible,.choice-links a:focus-visible{outline:3px solid var(--orange);outline-offset:3px;}
+  .mode-tab.on{background:#f7faff;}
+  .card-kicker{font-size:13px;font-weight:700;color:#9a4a10;margin-bottom:5px;}
+  .write-title{font-weight:800;font-size:26px;line-height:1.25;margin:0 0 12px;letter-spacing:-.03em;}
+  .write-card .form-intro{font-size:15px;margin-bottom:18px;}
+  .intake-action{display:flex;align-items:center;justify-content:center;min-height:48px;width:fit-content;padding:10px 19px;background:var(--navy);color:#fff;font-size:15px;font-weight:700;border-radius:9px;text-align:center;}
+  .intake-action:hover{background:var(--navy-dark);}
+  .call-hint{font-size:14px;line-height:1.65;border:1px solid #e5ebf2;background:#f5f8fb;border-radius:10px;padding:12px 14px;margin:0 0 18px;color:#425469;}
+  .call-hint b{color:var(--navy);}
+  .help-text{font-size:13px;color:#526071;margin:14px 0 11px;}
+  .choice-links{display:grid;gap:10px;}
+  .choice-links a{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1px 10px;padding:12px 14px;min-height:48px;border:1px solid #dce4ee;border-radius:9px;background:#f7faff;color:var(--navy);font-size:14px;}
+  .choice-links a:hover{border-color:var(--navy);}
+  .choice-links span{font-size:13px;color:#425469;}
+  @media (max-width:640px){.intake-action{width:100%;}.write-title{font-size:24px;}.mode-tab{padding:12px 11px;}.fab-call{display:none;}}
+  @media (max-width:360px){header.site a.btn-header{padding:10px 12px;}header.site .office-name{font-size:1.08rem;}header.site .office-tag{font-size:.72rem;}}
 </style>
 </head>
 <body>
@@ -176,7 +194,7 @@
       <a class="nav-link" href="/#services">취급 업무</a>
       <a class="nav-link" href="/#blog">블로그</a>
       <a class="nav-link" href="/#contact">오시는 길</a>
-      <a class="nav-link active" href="maemul.html" aria-current="page">매물접수</a>
+      <a class="nav-link active" href="maemul.html" aria-current="page">상담·매물접수</a>
       <a class="btn-header" href="tel:031-943-8000">전화 상담</a>
     </nav>
   </div>
@@ -186,26 +204,43 @@
   <section class="write-section">
     <div class="wrap">
 
-      <div class="mode-tabs" role="tablist" aria-label="의뢰 종류">
-        <a class="mode-tab" data-mode="sell" href="maemul.html?type=sell">🏢 매도·임대 의뢰<small>팔거나 임대하고 싶어요</small></a>
-        <a class="mode-tab" data-mode="buy" href="maemul.html?type=buy">🔍 매수·임차 상담<small>사거나 임차할 곳을 찾아요</small></a>
+      <div class="mode-tabs" aria-label="상담 종류" hidden>
+        <a class="mode-tab" data-mode="buy" href="/maemul.html?type=buy">매수·임차 상담<small>집이나 점포를 구해요</small></a>
+        <a class="mode-tab" data-mode="sell" href="/maemul.html?type=sell">매도·임대 의뢰<small>매물을 내놓아요</small></a>
       </div>
 
-      <div class="write-header">
-        <div>
-          <h1 class="write-title" id="modeTitle">매도·임대 의뢰</h1>
-          <p class="write-notice">🔒 남겨주신 내용은 공개되지 않으며, 대표 공인중개사 확인 후 개별 연락드립니다.</p>
+      <section data-panel="choose" aria-labelledby="choose-title">
+        <div class="write-card">
+          <h1 class="write-title" id="choose-title">무엇을 도와드릴까요?</h1>
+          <p class="form-intro">구하시는 분과 내놓으시는 분의 상담 방법이 달라요.</p>
+          <div class="choice-links">
+            <a href="/maemul.html?type=buy"><b>매수·임차 상담</b><span>전화로 상담하기 →</span></a>
+            <a href="/maemul.html?type=sell"><b>매도·임대 의뢰</b><span>네이버 폼으로 접수하기 →</span></a>
+          </div>
+          <noscript><p class="help-text"><a href="tel:031-943-8000">매수·임차 전화 상담</a> · <a href="https://naver.me/GGGziSV3">매도·임대 네이버 폼</a></p></noscript>
         </div>
-      </div>
+      </section>
 
-      <div class="write-card">
-        <p class="form-intro" id="modeIntro">
-          아파트·오피스텔·상가·토지·공장창고 등 <b>매도 또는 임대할 물건</b>을 접수해 주시면
-          대표 공인중개사가 직접 확인하고 연락드립니다.
-        </p>
-        <iframe class="form-frame" id="naverForm" src="https://naver.me/GGGziSV3" title="케이탑부동산 매물 접수 · 상담 의뢰 폼" loading="lazy"></iframe>
-        <p class="form-alt">폼이 보이지 않으면 <a href="https://naver.me/GGGziSV3" target="_blank" rel="noopener">여기에서 바로 접수</a>하시거나, 전화 <a href="tel:031-943-8000">031-943-8000</a>으로 문의해 주세요.</p>
-      </div>
+      <section data-panel="buy" aria-labelledby="buy-title" hidden>
+        <div class="write-card">
+          <p class="card-kicker">집이나 점포를 찾는 분</p>
+          <h1 class="write-title" id="buy-title">매수·임차 상담</h1>
+          <p class="form-intro">운정신도시에서 집이나 점포를 구하시나요? 매수·전세·월세나 분양 문의는 전화로 상담해 드립니다.</p>
+          <p class="call-hint"><b>전화 전에</b><br>원하시는 지역이나 단지, 거래 방식, 예산, 입주 시기를 알려주시면 상담에 도움이 됩니다.</p>
+          <a class="intake-action" href="tel:031-943-8000">031-943-8000 전화 상담</a>
+        </div>
+      </section>
+
+      <section data-panel="sell" aria-labelledby="sell-title" hidden>
+        <div class="write-card">
+          <p class="card-kicker">매물을 내놓는 분</p>
+          <h1 class="write-title" id="sell-title">매도·임대 의뢰</h1>
+          <p class="form-intro">팔거나 임대할 매물 정보를 네이버 폼에 남겨 주시면, 확인 후 연락드립니다.</p>
+          <p class="call-hint"><b>접수 전에</b><br>매물 주소(아파트는 단지명과 동·호수), 거래 방식과 희망 가격을 준비해 주세요.</p>
+          <a class="intake-action" href="https://naver.me/GGGziSV3" target="_blank" rel="noopener">네이버 폼으로 매물 접수 ↗</a>
+          <p class="help-text">네이버 폼이 새 창으로 열립니다.</p>
+        </div>
+      </section>
 
     </div>
   </section>
@@ -228,33 +263,18 @@
 
 <script>
 (function(){
-  var titles = {
-    sell: {
-      title: '매도·임대 의뢰',
-      intro: '아파트·오피스텔·상가·토지·공장창고 등 <b>매도 또는 임대할 물건</b>을 접수해 주시면 대표 공인중개사가 직접 확인하고 연락드립니다.'
-    },
-    buy: {
-      title: '매수·임차 상담',
-      intro: '<b>사거나 임차할 곳</b>을 찾고 계시면 조건을 남겨 주세요. 대표 공인중개사가 조건에 맞는 매물을 확인해 개별 연락드립니다.'
-    }
-  };
-  var params = new URLSearchParams(location.search);
-  var mode = params.get('type') === 'buy' ? 'buy' : 'sell';
-  var tabs = document.querySelectorAll('.mode-tab');
-  function apply(m){
-    tabs.forEach(function(t){ t.classList.toggle('on', t.getAttribute('data-mode') === m); });
-    document.getElementById('modeTitle').textContent = titles[m].title;
-    document.getElementById('modeIntro').innerHTML = titles[m].intro;
-  }
-  tabs.forEach(function(t){
-    t.addEventListener('click', function(e){
-      e.preventDefault();
-      var m = t.getAttribute('data-mode');
-      history.replaceState(null, '', 'maemul.html?type=' + m);
-      apply(m);
-    });
+  var requested = new URLSearchParams(window.location.search).get('type');
+  var mode = requested === 'buy' || requested === 'sell' ? requested : 'choose';
+  document.querySelectorAll('[data-panel]').forEach(function(panel){
+    panel.hidden = panel.getAttribute('data-panel') !== mode;
   });
-  apply(mode);
+  document.querySelectorAll('.mode-tab').forEach(function(tab){
+    if(tab.getAttribute('data-mode') === mode){
+      tab.classList.add('on');
+      tab.setAttribute('aria-current', 'page');
+    }
+  });
+  document.querySelector('.mode-tabs').hidden = mode === 'choose';
 })();
 </script>
 
