@@ -10,6 +10,7 @@
 {
   "@context": "https://schema.org",
   "@type": "RealEstateAgent",
+  "@id": "https://www.pajuktop.com/#office",
   "name": "케이탑부동산",
   "url": "https://www.pajuktop.com/",
   "telephone": "+82-31-943-8000",
@@ -231,6 +232,74 @@
   .hero-call{margin-top:16px;}
   @media (max-width:380px){.intent-link{padding:12px 10px;}.intent-link strong{font-size:15px;}}
 </style>
+
+<style id="ktop-category-listings-style">
+#services .ktop-category-cell{min-width:0}
+#services .ktop-category-listings{background:#fff;border:1px solid var(--line);border-radius:12px;margin-top:10px;padding:13px 12px 12px}
+#services .ktop-category-listings h3{margin:0 0 5px;color:var(--navy);font-size:15px;line-height:1.35;font-weight:800;letter-spacing:-.035em}
+#services .ktop-category-listings p{margin:0 0 9px;color:var(--sub);font-size:12px;line-height:1.5;word-break:keep-all}
+#services .ktop-category-links{display:grid;gap:5px}
+#services .ktop-category-links a{display:flex;align-items:center;justify-content:space-between;text-decoration:none;gap:4px;min-height:42px;color:var(--navy);border:1px solid #d8e1ea;background:#f7f9fc;border-radius:7px;font-size:13px;font-weight:750;padding:5px 8px;word-break:keep-all;line-height:1.35}
+#services .ktop-category-links a:hover,#services .ktop-category-links a:focus-visible{border-color:var(--orange);background:#fff7ed}
+@media(max-width:380px){#services .ktop-category-listings{padding:10px 8px}#services .ktop-category-links a{font-size:12px}}
+
+#services .ktop-category-listings{padding:14px 12px 12px;border-radius:13px}
+#services .ktop-category-listings h3{font-size:16px;margin-bottom:4px}
+#services .ktop-category-listings p{font-size:12px;margin-bottom:10px}
+#services .ktop-category-links{gap:7px}
+#services .ktop-category-links a{min-height:45px;border-radius:8px;font-size:13px;font-weight:800;padding:7px 10px;transition:box-shadow .18s ease,transform .18s ease,background .18s ease}
+#services .ktop-category-links a:hover{transform:translateY(-2px);box-shadow:0 4px 8px rgba(20,39,65,.19)}
+#services .ktop-category-links a:focus-visible{outline:2px solid #c44900;outline-offset:2px}
+#services .ktop-category-links a span:last-child{font-size:14px;font-weight:750;line-height:1;flex-shrink:0}
+@media(max-width:380px){#services .ktop-category-listings{padding:11px 8px}#services .ktop-category-links a{padding:7px 8px;font-size:12px}}
+@media(prefers-reduced-motion:reduce){#services .ktop-category-links a{transition:none}#services .ktop-category-links a:hover{transform:none}}
+
+#services .ktop-category-listings{border-top:3px solid #17385b}
+#services .ktop-category-links a{background:#1b3a5e;border-color:#1b3a5e;color:#fff}
+#services .ktop-category-links a:first-child{background:#b64700;border-color:#b64700;box-shadow:0 3px 6px rgba(182,71,0,.18)}
+#services .ktop-category-links a span:last-child{color:#ffbd83}
+#services .ktop-category-links a:first-child span:last-child{color:#fff}
+#services .ktop-category-links a:hover,#services .ktop-category-links a:focus-visible{background:#103256;border-color:#103256}
+#services .ktop-category-links a:first-child:hover,#services .ktop-category-links a:first-child:focus-visible{background:#973b00;border-color:#973b00}
+</style>
+<style id="ktop-editorial-styles">
+#ktop-unjeong-info{padding:55px 0;background:#fff;border-top:1px solid var(--line);scroll-margin-top:80px}
+#ktop-unjeong-info .sec-title{margin:0 0 6px}
+.ktop-info-kicker{display:block;font-size:12px;font-weight:800;color:var(--orange-dark);letter-spacing:.06em;margin-bottom:4px}
+.ktop-info-intro{display:flex;align-items:flex-end;justify-content:space-between;gap:15px;margin-bottom:21px}
+.ktop-info-intro p{color:var(--sub);font-size:14px}
+.ktop-info-more,.ktop-info-card .ktop-info-read{font-weight:750;color:var(--navy);font-size:13px}
+.ktop-info-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ktop-info-card{border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:10px;padding:14px 15px 15px;display:flex;flex-direction:column;min-height:167px;background:#fff;color:var(--ink)}
+.ktop-info-card:hover,.ktop-info-card:focus-visible{outline:2px solid var(--orange-dark);outline-offset:2px}
+.ktop-info-card h3{font-size:16px;color:var(--navy);line-height:1.48;margin-bottom:7px}
+.ktop-info-card time{color:var(--sub);font-size:12px;margin-top:auto;display:block}
+.ktop-info-card .ktop-info-read{margin-top:5px}
+.ktop-content-top{padding:39px 0;background:var(--soft);border-bottom:1px solid var(--line);color:var(--navy)}
+.ktop-content-top h1{font-size:clamp(30px,4vw,47px);line-height:1.28;letter-spacing:-.035em;margin:6px 0 9px}
+.ktop-content-top p{color:var(--sub);font-size:14px}
+.ktop-reading{max-width:845px}
+.ktop-crumb{margin-bottom:12px;color:var(--sub);font-size:13px}
+.ktop-crumb a,.ktop-reading-body a,.ktop-info-more:hover{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+.ktop-reading-body{padding-top:27px;padding-bottom:45px;font-size:16px}
+.ktop-reading-body h2{line-height:1.35;font-size:clamp(22px,3vw,27px);letter-spacing:-.025em;color:var(--navy);margin:29px 0 9px}
+.ktop-reading-body p{margin:9px 0;color:#334155}
+.ktop-reading-body ul,.ktop-reading-body ol{padding-left:23px;margin:11px 0}
+.ktop-reading-body .ktop-detail-lead{border-left:4px solid var(--orange);background:var(--soft);padding:14px 16px;color:var(--ink);border-radius:0 10px 10px 0}
+.ktop-reading-body table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+.ktop-reading-body th,.ktop-reading-body td{border:1px solid var(--line);padding:8px 12px;text-align:left;vertical-align:top}
+.ktop-reading-body th{background:#f5f7fb;color:var(--navy);font-weight:700}
+.ktop-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:13px 0}
+.ktop-facts div{background:var(--soft);border-radius:10px;padding:8px 12px;min-width:0}
+.ktop-facts dt{font-size:12px;color:var(--sub)}
+.ktop-facts dd{margin:0;font-weight:730;color:var(--navy)}
+.ktop-sources{border-top:1px solid var(--line);margin-top:23px;padding-top:0}
+.ktop-sources li{font-size:14px;margin:6px 0}
+.ktop-index-grid{padding:34px 0 60px}
+.ktop-index-grid .ktop-info-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:850px){.ktop-info-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){#ktop-unjeong-info{padding:35px 0}.ktop-info-intro{align-items:start}.ktop-info-more{white-space:nowrap}.ktop-info-card{min-height:152px;padding:10px}.ktop-info-card h3{font-size:14px}.ktop-content-top{padding:25px 0}.ktop-reading-body{font-size:15px}.ktop-reading-body th,.ktop-reading-body td{padding:6px}.ktop-facts dd{font-size:13px}}
+</style>
 </head>
 <body>
 
@@ -301,22 +370,22 @@
     <div class="container">
       <h2 class="sec-title">주요 취급 업무</h2>
       <div class="property-card-grid">
-        <a class="property-card" href="/maemul.html?type=buy">
+        <div class="ktop-category-cell"><a class="property-card" href="/maemul.html?type=buy">
           <div class="cat-card-img" style="background-image:url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&q=80')"></div>
           <div class="cat-card-overlay"></div>
           <div class="cat-card-body">
             <span class="cat-card-name">아파트 매매·전월세</span>
             <span class="cat-card-more">매수·임차 상담 →</span>
           </div>
-        </a>
-        <a class="property-card" href="/maemul.html">
+        </a><section class="ktop-category-listings" id="ktop-apartment-listings" aria-labelledby="ktop-apartment-listings-title"><h3 id="ktop-apartment-listings-title">아파트 매물</h3><p>네이버에 등록한 케이탑 매물</p><div class="ktop-category-links"><a href="https://fin.land.naver.com/realtors/1IYVu4Y7ST?articleTradeTypes=A1&amp;articleRealEstateTypes=A01&amp;complexNumber=129653"><span>아파트 매매</span><span aria-hidden="true">↗</span></a><a href="https://fin.land.naver.com/realtors/1IYVu4Y7ST?articleTradeTypes=B1&amp;articleRealEstateTypes=A01&amp;complexNumber=129653"><span>아파트 전세</span><span aria-hidden="true">↗</span></a><a href="https://fin.land.naver.com/realtors/1IYVu4Y7ST?articleTradeTypes=B2&amp;articleRealEstateTypes=A01&amp;complexNumber=129653"><span>아파트 월세</span><span aria-hidden="true">↗</span></a></div></section></div>
+        <div class="ktop-category-cell"><a class="property-card" href="/maemul.html">
           <div class="cat-card-img" style="background-image:url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80')"></div>
           <div class="cat-card-overlay"></div>
           <div class="cat-card-body">
             <span class="cat-card-name">상가 · 토지</span>
             <span class="cat-card-more">상담·매물접수 →</span>
           </div>
-        </a>
+        </a><section class="ktop-category-listings" id="ktop-shop-land-listings" aria-labelledby="ktop-shop-land-listings-title"><h3 id="ktop-shop-land-listings-title">상가·토지 매물</h3><p>네이버에 등록한 케이탑 매물</p><div class="ktop-category-links"><a href="https://fin.land.naver.com/realtors/1IYVu4Y7ST?articleTradeTypes=A1-B1-B2&amp;articleRealEstateTypes=D02&amp;complexNumber=129653"><span>상가 매물</span><span aria-hidden="true">↗</span></a><a href="https://fin.land.naver.com/realtors/1IYVu4Y7ST?articleTradeTypes=A1-B1-B2&amp;articleRealEstateTypes=E03&amp;complexNumber=129653"><span>토지 매물</span><span aria-hidden="true">↗</span></a></div></section></div>
         <a class="property-card" href="/maemul.html?type=buy">
           <div class="cat-card-img" style="background-image:url('https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?w=600&q=80')"></div>
           <div class="cat-card-overlay"></div>
@@ -399,6 +468,7 @@
     </div>
   </section>
 
+<section class="section" id="ktop-unjeong-info" aria-labelledby="ktop-unjeong-info-title"><div class="container"><div class="ktop-info-intro"><div><span class="ktop-info-kicker">케이탑부동산 · 지역 정보</span><h2 class="sec-title" id="ktop-unjeong-info-title">운정 아파트와 부동산 정보</h2><p>단지 정보, 실거래 분석, 대출 체크리스트와 운정 교통 소식을 홈페이지에서 직접 읽어보세요.</p></div><a class="ktop-info-more" href="unjeong-info.html">정보글 전체 →</a></div><div class="ktop-info-grid"><a class="ktop-info-card" href="unjeong-urban-prime.html"><span class="ktop-info-kicker">단지 정보</span><h3>초롱꽃마을 12단지 e편한세상 운정 어반프라임</h3><time datetime="2026-12-11">2026.12.11</time><span class="ktop-info-read">글 읽기 →</span></a><a class="ktop-info-card" href="unjeong-apartment-trades-2026-12-14.html"><span class="ktop-info-kicker">실거래 분석</span><h3>운정 아파트 매매 실거래 | 2026년 12월 14~20일</h3><time datetime="2026-12-22">2026.12.22</time><span class="ktop-info-read">글 읽기 →</span></a><a class="ktop-info-card" href="unjeong-home-loan-checklist.html"><span class="ktop-info-kicker">대출·제도</span><h3>운정 매매·전세 잔금일: 기금대출 체크리스트</h3><time datetime="2026-12-16">2026.12.16</time><span class="ktop-info-read">글 읽기 →</span></a><a class="ktop-info-card" href="gtx-a-unjeong-dongtan-info.html"><span class="ktop-info-kicker">교통 소식</span><h3>GTX-A 운정중앙~동탄 직결과 삼성역 정차, 어떻게 다른가요?</h3><time datetime="2026-12-22">2026.12.22</time><span class="ktop-info-read">글 읽기 →</span></a></div></div></section>
 </main>
 
 <footer class="site-footer-v2">
